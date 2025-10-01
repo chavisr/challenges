@@ -2,6 +2,10 @@
 
 A simple Python script for retrieving EC2 instance metadata using **Instance Metadata Service v2 (IMDSv2)**, with support for recursive metadata traversal and clean JSON output.
 
+> [!NOTE]
+> This project is based on the original work by bluprince13:
+> https://github.com/bluprince13/aws-metadata-json/blob/master/src/get_metadata.py
+
 ---
 
 ## Quick Start
